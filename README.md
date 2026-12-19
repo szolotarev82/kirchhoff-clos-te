@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1479654853.svg)](https://doi.org/10.5281/zenodo.25427847)
 # Kirchhoff-TE: Energetic Traffic Engineering for 3-Tier Clos Fabrics
 
 A lightweight Go prototype of an SDN traffic engineering optimizer (WCMP / Packet Spraying) for 3-tier data center switching fabrics (**Clos / Fat-Tree**, **RoCEv2**), based on **Thomson's principle** and **generalized Kirchhoff's laws**.
